@@ -33,7 +33,7 @@ WxTerm은 AI 어시스턴트를 내장한 크로스 플랫폼 멀티 프로토�
 curl -fsSL https://www.oupula.com/install.sh | sudo bash -s -- install wxterm
 ```
 
-- 런타임 의존성 구성 요소: `wxrt-common` (>= 1.0.12) — Linux / FreeBSD (included on this release page)
+- 런타임 의존성 구성 요소: `wxrt-common` (>= 1.0.13) — Linux / FreeBSD (included on this release page)
 - Windows / macOS: libwxrt is bundled inside the package
 
 ## 수동 설치 방법

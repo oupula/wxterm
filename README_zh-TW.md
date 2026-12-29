@@ -33,7 +33,7 @@ WxTerm 是內建 AI 助理的跨平台多協定終端機——不必逐條敲命
 curl -fsSL https://www.oupula.com/install.sh | sudo bash -s -- install wxterm
 ```
 
-- 相依元件: `wxrt-common` (>= 1.0.12) — Linux / FreeBSD (included on this release page)
+- 相依元件: `wxrt-common` (>= 1.0.13) — Linux / FreeBSD (included on this release page)
 - Windows / macOS: libwxrt is bundled inside the package
 
 ## 手動安裝說明

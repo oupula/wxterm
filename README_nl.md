@@ -45,7 +45,7 @@ De opdrachtregel heeft veertig jaar op dit moment gewacht.
 curl -fsSL https://www.oupula.com/install.sh | sudo bash -s -- install wxterm
 ```
 
-- Runtime-afhankelijkheid: `wxrt-common` (>= 1.0.12) — Linux / FreeBSD (included on this release page)
+- Runtime-afhankelijkheid: `wxrt-common` (>= 1.0.13) — Linux / FreeBSD (included on this release page)
 - Windows / macOS: libwxrt is bundled inside the package
 
 ## Handmatige installatie

@@ -45,7 +45,7 @@ Baris perintah telah menunggu momen ini selama empat puluh tahun.
 curl -fsSL https://www.oupula.com/install.sh | sudo bash -s -- install wxterm
 ```
 
-- Komponen dependensi: `wxrt-common` (>= 1.0.12) — Linux / FreeBSD (included on this release page)
+- Komponen dependensi: `wxrt-common` (>= 1.0.13) — Linux / FreeBSD (included on this release page)
 - Windows / macOS: libwxrt is bundled inside the package
 
 ## Instalasi manual

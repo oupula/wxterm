@@ -45,7 +45,7 @@ WxTerm طرفية متعددة الأنظمة والبروتوكولات مع م
 curl -fsSL https://www.oupula.com/install.sh | sudo bash -s -- install wxterm
 ```
 
-- مكوّن تابع: `wxrt-common` (>= 1.0.12) — Linux / FreeBSD (included on this release page)
+- مكوّن تابع: `wxrt-common` (>= 1.0.13) — Linux / FreeBSD (included on this release page)
 - Windows / macOS: libwxrt is bundled inside the package
 
 ## دليل التثبيت اليدوي

@@ -45,7 +45,7 @@ Wiersz poleceń czekał na tę chwilę czterdzieści lat.
 curl -fsSL https://www.oupula.com/install.sh | sudo bash -s -- install wxterm
 ```
 
-- Zależność środowiska: `wxrt-common` (>= 1.0.12) — Linux / FreeBSD (included on this release page)
+- Zależność środowiska: `wxrt-common` (>= 1.0.13) — Linux / FreeBSD (included on this release page)
 - Windows / macOS: libwxrt is bundled inside the package
 
 ## Instalacja ręczna

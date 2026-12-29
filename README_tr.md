@@ -45,7 +45,7 @@ Komut satırı bu anı kırk yıldır bekliyordu.
 curl -fsSL https://www.oupula.com/install.sh | sudo bash -s -- install wxterm
 ```
 
-- Çalışma zamanı bağımlılığı: `wxrt-common` (>= 1.0.12) — Linux / FreeBSD (included on this release page)
+- Çalışma zamanı bağımlılığı: `wxrt-common` (>= 1.0.13) — Linux / FreeBSD (included on this release page)
 - Windows / macOS: libwxrt is bundled inside the package
 
 ## Manuel kurulum

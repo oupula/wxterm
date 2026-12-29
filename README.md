@@ -45,7 +45,7 @@ The command line has waited forty years for this.
 curl -fsSL https://www.oupula.com/install.sh | sudo bash -s -- install wxterm
 ```
 
-- Runtime dependency: `wxrt-common` (>= 1.0.12) — Linux / FreeBSD (included on this release page)
+- Runtime dependency: `wxrt-common` (>= 1.0.13) — Linux / FreeBSD (included on this release page)
 - Windows / macOS: libwxrt is bundled inside the package
 
 ## Manual installation

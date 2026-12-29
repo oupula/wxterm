@@ -45,7 +45,7 @@ La riga di comando aspettava questo momento da quarant'anni.
 curl -fsSL https://www.oupula.com/install.sh | sudo bash -s -- install wxterm
 ```
 
-- Dipendenza runtime: `wxrt-common` (>= 1.0.12) — Linux / FreeBSD (included on this release page)
+- Dipendenza runtime: `wxrt-common` (>= 1.0.13) — Linux / FreeBSD (included on this release page)
 - Windows / macOS: libwxrt is bundled inside the package
 
 ## Installazione manuale

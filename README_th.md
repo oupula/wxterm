@@ -45,7 +45,7 @@ WxTerm คือเทอร์มินัลมัลติโปรโตค�
 curl -fsSL https://www.oupula.com/install.sh | sudo bash -s -- install wxterm
 ```
 
-- ไลบรารีที่จำเป็น: `wxrt-common` (>= 1.0.12) — Linux / FreeBSD (included on this release page)
+- ไลบรารีที่จำเป็น: `wxrt-common` (>= 1.0.13) — Linux / FreeBSD (included on this release page)
 - Windows / macOS: libwxrt is bundled inside the package
 
 ## คู่มือการติดตั้งด้วยตนเอง
